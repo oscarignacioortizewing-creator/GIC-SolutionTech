@@ -1,0 +1,5 @@
+__pycache__/
+*.db
+gic_errors.log
+.venv/
+.DS_Store
